@@ -335,7 +335,7 @@ export const paintRules = (t: Flavor): PaintRule[] => {
     {
       dataLayer: "roads",
       symbolizer: new LineSymbolizer({
-        color: t.major,
+        color: t.other,
         width: (z, f) => {
           return exp(1.6, [
             [14, 0],
@@ -351,7 +351,7 @@ export const paintRules = (t: Flavor): PaintRule[] => {
     {
       dataLayer: "roads",
       symbolizer: new LineSymbolizer({
-        color: t.major,
+        color: t.minor_a,
         width: (z, f) => {
           return exp(1.6, [
             [13, 0],
@@ -383,7 +383,7 @@ export const paintRules = (t: Flavor): PaintRule[] => {
     {
       dataLayer: "roads",
       symbolizer: new LineSymbolizer({
-        color: t.major,
+        color: t.highway,
         width: (z, f) => {
           return exp(1.6, [
             [3, 0],
